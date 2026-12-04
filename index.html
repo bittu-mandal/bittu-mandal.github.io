@@ -3,298 +3,461 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Bittu Mandal | Migration & Ageing Research</title>
+  <title>Bittu Mandal | Migration &amp; Ageing Research</title>
+  <meta name="description" content="Quantitative social researcher working on migration, population health, and ageing. Consultant, National Centre for Good Governance (NCGG), Government of India." />
+  <meta property="og:title" content="Bittu Mandal | Migration &amp; Ageing Research" />
+  <meta property="og:description" content="Quantitative social researcher working on migration, population health, and ageing." />
+  <meta property="og:image" content="https://bittu-mandal.github.io/bittu-profile.jpeg" />
+  <meta property="og:url" content="https://bittu-mandal.github.io/" />
+  <meta name="theme-color" content="#9e6544" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%239e6544'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='700' font-size='26' fill='white' text-anchor='middle'%3EBM%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@300;400&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-  <div class="page">
+  <a class="skip-link" href="#about">Skip to content</a>
 
-    <!-- LEFT PANEL -->
-    <aside class="sidebar">
-      <div class="sidebar-inner">
-        <div class="profile-block">
-          <div class="profile-photo">
-            <!-- Optional photo – if file not present, circle stays as gradient ring -->
-            <img src="bittu-profile.jpeg"
-                 alt="Profile photo of Bittu Mandal"
-                 onerror="this.style.display='none';" />
+  <!-- shared icons -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-chev" viewBox="0 0 8 12"><path d="M1.5 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 12 12"><path d="M4 1h7v7M11 1L1 11" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  </svg>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a class="badge" href="#top" aria-label="Bittu Mandal, home">BM</a>
+    </div>
+  </header>
+
+  <button class="menu-button" type="button" aria-controls="menu" aria-expanded="false">Menu</button>
+
+  <!-- ===== FULL-SCREEN MENU ===== -->
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu">
+    <div class="container">
+      <div class="menu-top">
+        <a class="badge" href="#top" data-close>BM</a>
+        <button class="menu-close" type="button" data-close>Close</button>
+      </div>
+
+      <div class="menu-grid">
+        <div>
+          <p class="menu-col-title">Navigation menu</p>
+          <nav class="menu-nav" aria-label="Sections">
+            <a href="#about" data-close>About</a>
+            <a href="#research" data-close>Research</a>
+            <a href="#publications" data-close>Publications</a>
+            <a href="#cv" data-close>CV</a>
+            <a href="#contact" data-close>Contact</a>
+          </nav>
+        </div>
+
+        <div>
+          <p class="menu-col-title">Quick links</p>
+          <div class="quick">
+            <a href="CV_Bittu_Mandal.pdf" target="_blank" rel="noopener noreferrer">
+              <span class="quick-title">Download CV (PDF) <svg class="chev"><use href="#i-chev"/></svg></span>
+              <span class="quick-text">You can download my full curriculum vitae here.</span>
+            </a>
+            <a href="https://scholar.google.co.in/citations?user=TPqUQ58AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">
+              <span class="quick-title">Google Scholar <svg class="chev"><use href="#i-chev"/></svg></span>
+              <span class="quick-text">scholar.google.co.in</span>
+            </a>
+            <a href="https://orcid.org/0000-0002-8764-4946" target="_blank" rel="noopener noreferrer">
+              <span class="quick-title">ORCID <svg class="chev"><use href="#i-chev"/></svg></span>
+              <span class="quick-text">orcid.org/0000-0002-8764-4946</span>
+            </a>
           </div>
+        </div>
 
-          <h1 class="name">Dr. Bittu Mandal</h1>
-          <p class="affiliation">
-            Consultant, National Centre for Good Governance (NCGG), GoI<br>
+        <div>
+          <p class="menu-col-title">Latest publications</p>
+          <ul class="menu-pubs">
+            <li>
+              <span class="meta">2025 · Experimental Gerontology</span>
+              <a class="t" href="https://doi.org/10.1016/j.exger.2025.112966" target="_blank" rel="noopener noreferrer">Life after migration: A comparative study on successful aging in India</a>
+              <a class="more" href="https://doi.org/10.1016/j.exger.2025.112966" target="_blank" rel="noopener noreferrer">Read more <svg class="chev"><use href="#i-chev"/></svg></a>
+            </li>
+            <li>
+              <span class="meta">2025 · Scientific Reports</span>
+              <a class="t" href="https://doi.org/10.1038/s41598-025-14489-9" target="_blank" rel="noopener noreferrer">Later-life migration and depression among older adults in India: examining the role of functional limitations</a>
+              <a class="more" href="https://doi.org/10.1038/s41598-025-14489-9" target="_blank" rel="noopener noreferrer">Read more <svg class="chev"><use href="#i-chev"/></svg></a>
+            </li>
+            <li>
+              <span class="meta">2025 · PLOS One</span>
+              <a class="t" href="https://doi.org/10.1371/journal.pone.0326096" target="_blank" rel="noopener noreferrer">Understanding the Impact of Urban Exposure on Obesity among Middle and Old-Age Migrants in India</a>
+              <a class="more" href="https://doi.org/10.1371/journal.pone.0326096" target="_blank" rel="noopener noreferrer">Read more <svg class="chev"><use href="#i-chev"/></svg></a>
+            </li>
+          </ul>
+          <p style="margin-top:20px"><a class="button button--ghost" href="#publications" data-close>See all publications <svg class="chev"><use href="#i-chev"/></svg></a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div class="hero-text stack">
+          <span class="eyebrow">Migration &amp; Ageing Research</span>
+          <div class="headbox">
+            <h1>Dr. Bittu Mandal</h1>
+          </div>
+          <p class="hero-lead">
+            Consultant, National Centre for Good Governance (NCGG), GoI<br />
             Ph.D. Economics — IIT Indore
           </p>
+          <div class="button-row">
+            <a class="button" href="#research">Explore research <svg class="chev"><use href="#i-chev"/></svg></a>
+            <a class="button button--ghost" href="#publications">Publications <svg class="chev"><use href="#i-chev"/></svg></a>
+          </div>
         </div>
 
-        <!-- LEFT NAVIGATION -->
-        <nav class="side-nav">
-          <a href="#about">About</a>
-          <a href="#research">Research</a>
-          <a href="#publications">Publications</a>
-          <a href="#cv">CV</a>
-          <a href="#contact">Contact</a>
-        </nav>
+        <figure class="hero-photo" style="margin:0">
+          <img src="bittu-profile.jpeg" alt="Profile photo of Bittu Mandal" width="960" height="960" />
+          <figcaption class="hero-caption">Dr. Bittu Mandal · New Delhi, India</figcaption>
+        </figure>
       </div>
-    </aside>
+    </section>
 
-    <!-- RIGHT CONTENT -->
-    <main class="content">
+    <nav class="subnav" aria-label="On this page">
+      <div class="container">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#cv">CV</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
 
-      <!-- ABOUT -->
-      <section id="about" class="section hero">
-        <h2>About</h2>
-        <p>
-I am a quantitative social researcher working on migration, population health, and ageing. 
-          I study how migration, social conditions, and environmental exposures shape health 
-          and well-being across the life course, using large-scale survey data and advanced econometric modelling. 
-          Alongside my academic work, I contribute to governance evaluations and public service delivery reforms 
-          as a Consultant at the National Centre for Good Governance, Government of India. 
-                  </p>
-        <p>
-          When I’m not modelling data, I’m drifting inside a novel, trying to middle a cover drive, 
-          or catching the thrill of a clean nutmeg.
-        </p>
-      </section>
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="band band--white">
+      <div class="container split">
+        <div class="stack">
+          <span class="eyebrow">About</span>
+          <div class="headbox">
+            <h2>Migration, population health, and ageing</h2>
+          </div>
+        </div>
 
-      <!-- RESEARCH -->
-      <section id="research" class="section section-alt">
-        <h2>Research</h2>
+        <div class="about-body">
+          <p>
+            I am a quantitative social researcher working on migration, population health, and ageing.
+            I study how migration, social conditions, and environmental exposures shape health
+            and well-being across the life course, using large-scale survey data and advanced econometric modelling.
+            Alongside my academic work, I contribute to governance evaluations and public service delivery reforms
+            as a Consultant at the National Centre for Good Governance, Government of India.
+          </p>
+          <p class="aside">
+            When I’m not modelling data, I’m drifting inside a novel, trying to middle a cover drive,
+            or catching the thrill of a clean nutmeg.
+          </p>
+        </div>
+      </div>
+    </section>
 
-        <div class="card-grid">
-          <article class="card">
-            <h3>Internal Migration &amp; Ageing</h3>
-            <p>
-              Later-life health trajectories, depression, multimorbidity, and the role of
-              migration histories in shaping successful ageing.
-            </p>
+    <!-- ===== RESEARCH ===== -->
+    <section id="research" class="band band--stone">
+      <div class="container">
+        <div class="section-intro stack">
+          <span class="eyebrow">Research</span>
+          <div class="headbox">
+            <h2>How migration shapes health across the life course</h2>
+          </div>
+        </div>
+
+        <div class="themes">
+          <article class="theme">
+            <div class="theme-head">
+              <svg class="theme-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <circle cx="7" cy="8" r="3"/><circle cx="25" cy="24" r="3"/>
+                <path d="M10 8.5c7 0 12 4 12 12"/><path d="M19 17.5l3 3 3-3"/>
+              </svg>
+              <h3>Internal Migration &amp; Ageing</h3>
+            </div>
+            <p>Later-life health trajectories, depression, multimorbidity, and the role of
+              migration histories in shaping successful ageing.</p>
           </article>
 
-          <article class="card">
-            <h3>Urban Exposure &amp; Obesity</h3>
-            <p>
-              Impact of timing, duration, and intensity of urban residence on obesity and
-              cardiometabolic risks among middle-aged and older migrants.
-            </p>
+          <article class="theme">
+            <div class="theme-head">
+              <svg class="theme-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M3 28h26M6 28V13h9v15M15 28V5h11v23"/>
+                <path d="M9 17h3M9 21h3M9 25h3M18.5 9h4M18.5 13h4M18.5 17h4M18.5 21h4"/>
+              </svg>
+              <h3>Urban Exposure &amp; Obesity</h3>
+            </div>
+            <p>Impact of timing, duration, and intensity of urban residence on obesity and
+              cardiometabolic risks among middle-aged and older migrants.</p>
           </article>
 
-          <article class="card">
-            <h3>Mental Health &amp; Functional Limitations</h3>
-            <p>
-              Functional disability, social exclusion, and pathways to depression among
-              older adults in India.
-            </p>
+          <article class="theme">
+            <div class="theme-head">
+              <svg class="theme-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M16 27S4 20 4 11.5A6 6 0 0 1 16 9a6 6 0 0 1 12 2.5C28 20 16 27 16 27z"/>
+                <path d="M7 16h5l2-4 3 8 2-4h6"/>
+              </svg>
+              <h3>Mental Health &amp; Functional Limitations</h3>
+            </div>
+            <p>Functional disability, social exclusion, and pathways to depression among
+              older adults in India.</p>
           </article>
 
-          <article class="card">
-            <h3>Public Service Delivery</h3>
-            <p>
-              Administrative data analysis of Right to Service Acts, digital platforms,
-              and governance reforms across Indian states.
-            </p>
+          <article class="theme">
+            <div class="theme-head">
+              <svg class="theme-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M7 3h13l6 6v20H7z"/><path d="M20 3v6h6"/><path d="M11.5 18.5l3.5 3.5 6.5-7"/>
+              </svg>
+              <h3>Public Service Delivery</h3>
+            </div>
+            <p>Administrative data analysis of Right to Service Acts, digital platforms,
+              and governance reforms across Indian states.</p>
           </article>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- PUBLICATIONS -->
-      <section id="publications" class="section">
-        <h2>Publications</h2>
+    <!-- ===== PUBLICATIONS ===== -->
+    <section id="publications" class="band band--stone-light">
+      <div class="container split">
+        <div class="pub-side">
+          <div class="stack">
+            <span class="eyebrow">Publications</span>
+            <div class="headbox">
+              <h2>Journal articles</h2>
+            </div>
+          </div>
+          <div class="pub-stat"><span class="num">11</span><span class="lbl">Articles</span></div>
+          <div class="button-row">
+            <a class="button" href="https://scholar.google.co.in/citations?user=TPqUQ58AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <svg class="chev"><use href="#i-chev"/></svg></a>
+            <a class="button button--ghost" href="https://orcid.org/0000-0002-8764-4946" target="_blank" rel="noopener noreferrer">ORCID <svg class="chev"><use href="#i-chev"/></svg></a>
+          </div>
+        </div>
 
-        <ol class="pub-list">
-          <li>
-            <strong>Mandal, B.</strong>, Pradhan, K. C., &amp; Balachandran, A. (2025).
-            <em>Life after migration: A comparative study on successful aging in India.</em>
-            Experimental Gerontology, 112966.
-            <a href="https://doi.org/10.1016/j.exger.2025.112966"
-               target="_blank" rel="noopener noreferrer">
-              https://doi.org/10.1016/j.exger.2025.112966
-            </a>
+        <ol class="pubs">
+          <li class="pub">
+            <span class="pub-no">01</span>
+            <div>
+              <p class="pub-meta">Experimental Gerontology · 2025</p>
+              <h3 class="pub-title"><a href="https://doi.org/10.1016/j.exger.2025.112966" target="_blank" rel="noopener noreferrer">Life after migration: A comparative study on successful aging in India.</a></h3>
+              <p class="pub-cite"><strong>Mandal, B.</strong>, Pradhan, K. C., &amp; Balachandran, A. (2025). Experimental Gerontology, 112966.</p>
+              <a class="more" href="https://doi.org/10.1016/j.exger.2025.112966" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.exger.2025.112966 <svg class="chev"><use href="#i-chev"/></svg></a>
+            </div>
           </li>
 
-          <li>
-            <strong>Mandal, B.</strong>, &amp; Pradhan, K. C. (2025).
-            <em>Later-life migration and depression among older adults in India: examining the role of functional limitations.</em>
-            Scientific Reports, 15, 36832.
-            <a href="https://doi.org/10.1038/s41598-025-14489-9"
-               target="_blank" rel="noopener noreferrer">
-              https://doi.org/10.1038/s41598-025-14489-9
-            </a>
+          <li class="pub">
+            <span class="pub-no">02</span>
+            <div>
+              <p class="pub-meta">Scientific Reports · 2025</p>
+              <h3 class="pub-title"><a href="https://doi.org/10.1038/s41598-025-14489-9" target="_blank" rel="noopener noreferrer">Later-life migration and depression among older adults in India: examining the role of functional limitations.</a></h3>
+              <p class="pub-cite"><strong>Mandal, B.</strong>, &amp; Pradhan, K. C. (2025). Scientific Reports, 15, 36832.</p>
+              <a class="more" href="https://doi.org/10.1038/s41598-025-14489-9" target="_blank" rel="noopener noreferrer">https://doi.org/10.1038/s41598-025-14489-9 <svg class="chev"><use href="#i-chev"/></svg></a>
+            </div>
           </li>
 
-          <li>
-            <strong>Mandal, B.</strong>, &amp; Pradhan, K. C. (2025).
-            <em>Understanding the Impact of Urban Exposure on Obesity among Middle and Old-Age Migrants in India.</em>
-            PLOS One, 20(7): e0326096.
-            <a href="https://doi.org/10.1371/journal.pone.0326096"
-               target="_blank" rel="noopener noreferrer">
-              https://doi.org/10.1371/journal.pone.0326096
-            </a>
-            <br />
-            <span class="note">
-              Featured in The Hindu (India), Nipponese (Japan), and the American Association for the Advancement of Science (AAAS).
-            </span>
+          <li class="pub">
+            <span class="pub-no">03</span>
+            <div>
+              <p class="pub-meta">PLOS One · 2025</p>
+              <h3 class="pub-title"><a href="https://doi.org/10.1371/journal.pone.0326096" target="_blank" rel="noopener noreferrer">Understanding the Impact of Urban Exposure on Obesity among Middle and Old-Age Migrants in India.</a></h3>
+              <p class="pub-cite"><strong>Mandal, B.</strong>, &amp; Pradhan, K. C. (2025). PLOS One, 20(7): e0326096.</p>
+              <span class="pub-note">Featured in The Hindu (India), Nipponese (Japan), and the American Association for the Advancement of Science (AAAS).</span><br />
+              <a class="more" href="https://doi.org/10.1371/journal.pone.0326096" target="_blank" rel="noopener noreferrer">https://doi.org/10.1371/journal.pone.0326096 <svg class="chev"><use href="#i-chev"/></svg></a>
+            </div>
           </li>
 
-          <li>
-            <strong>Mandal, B.</strong>, &amp; Pradhan, K. C. (2025).
-            <em>Association Between Rural-to-Urban Migration and the Onset of Hypertension Among Middle-Aged and Older Population: Evidence from India.</em>
-            (Forthcoming) BMC Public Health, 25, 2355.
-            <a href="https://doi.org/10.1186/s12889-025-22267-5"
-               target="_blank" rel="noopener noreferrer">
-              https://doi.org/10.1186/s12889-025-22267-5
-            </a>
+          <li class="pub">
+            <span class="pub-no">04</span>
+            <div>
+              <p class="pub-meta">BMC Public Health · 2025</p>
+              <h3 class="pub-title"><a href="https://doi.org/10.1186/s12889-025-22267-5" target="_blank" rel="noopener noreferrer">Association Between Rural-to-Urban Migration and the Onset of Hypertension Among Middle-Aged and Older Population: Evidence from India.</a></h3>
+              <p class="pub-cite"><strong>Mandal, B.</strong>, &amp; Pradhan, K. C. (2025). (Forthcoming) BMC Public Health, 25, 2355.</p>
+              <a class="more" href="https://doi.org/10.1186/s12889-025-22267-5" target="_blank" rel="noopener noreferrer">https://doi.org/10.1186/s12889-025-22267-5 <svg class="chev"><use href="#i-chev"/></svg></a>
+            </div>
           </li>
 
-          <li>
-            <strong>Mandal, B.</strong>, &amp; Pradhan, K. C. (2024).
-            <em>A comparative study of health outcomes between elderly Migrant and non-migrant population in India: Exploring health disparities through propensity score matching.</em>
-            SSM - Population Health, 25, 101619.
-            <a href="https://doi.org/10.1016/J.SSMPH.2024.101619"
-               target="_blank" rel="noopener noreferrer">
-              https://doi.org/10.1016/J.SSMPH.2024.101619
-            </a>
+          <li class="pub">
+            <span class="pub-no">05</span>
+            <div>
+              <p class="pub-meta">SSM - Population Health · 2024</p>
+              <h3 class="pub-title"><a href="https://doi.org/10.1016/J.SSMPH.2024.101619" target="_blank" rel="noopener noreferrer">A comparative study of health outcomes between elderly Migrant and non-migrant population in India: Exploring health disparities through propensity score matching.</a></h3>
+              <p class="pub-cite"><strong>Mandal, B.</strong>, &amp; Pradhan, K. C. (2024). SSM - Population Health, 25, 101619.</p>
+              <a class="more" href="https://doi.org/10.1016/J.SSMPH.2024.101619" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/J.SSMPH.2024.101619 <svg class="chev"><use href="#i-chev"/></svg></a>
+            </div>
           </li>
 
-          <li>
-            <strong>Mandal, B.</strong>, Pradhan, K. C., Mohanty, P., &amp; Muhammad, T. (2023).
-            <em>Migration status, physical limitations and associated self-rated health: a study of older Indian adults.</em>
-            BMC Geriatrics, 23(1), 1–16.
-            <a href="https://doi.org/10.1186/s12877-023-04002-0"
-               target="_blank" rel="noopener noreferrer">
-              https://doi.org/10.1186/s12877-023-04002-0
-            </a>
+          <li class="pub">
+            <span class="pub-no">06</span>
+            <div>
+              <p class="pub-meta">BMC Geriatrics · 2023</p>
+              <h3 class="pub-title"><a href="https://doi.org/10.1186/s12877-023-04002-0" target="_blank" rel="noopener noreferrer">Migration status, physical limitations and associated self-rated health: a study of older Indian adults.</a></h3>
+              <p class="pub-cite"><strong>Mandal, B.</strong>, Pradhan, K. C., Mohanty, P., &amp; Muhammad, T. (2023). BMC Geriatrics, 23(1), 1–16.</p>
+              <a class="more" href="https://doi.org/10.1186/s12877-023-04002-0" target="_blank" rel="noopener noreferrer">https://doi.org/10.1186/s12877-023-04002-0 <svg class="chev"><use href="#i-chev"/></svg></a>
+            </div>
           </li>
 
-          <li>
-            Muhammad, T., Lee, S., Pai, M., &amp; <strong>Mandal, B.</strong> (2024).
-            <em>Association between sleep quality, sleep duration, and physical frailty among adults aged 50 years and older in India.</em>
-            BMC Public Health, 24(1), 3120.
-            <a href="https://doi.org/10.1186/S12889-024-20606-6"
-               target="_blank" rel="noopener noreferrer">
-              https://doi.org/10.1186/S12889-024-20606-6
-            </a>
+          <li class="pub">
+            <span class="pub-no">07</span>
+            <div>
+              <p class="pub-meta">BMC Public Health · 2024</p>
+              <h3 class="pub-title"><a href="https://doi.org/10.1186/S12889-024-20606-6" target="_blank" rel="noopener noreferrer">Association between sleep quality, sleep duration, and physical frailty among adults aged 50 years and older in India.</a></h3>
+              <p class="pub-cite">Muhammad, T., Lee, S., Pai, M., &amp; <strong>Mandal, B.</strong> (2024). BMC Public Health, 24(1), 3120.</p>
+              <a class="more" href="https://doi.org/10.1186/S12889-024-20606-6" target="_blank" rel="noopener noreferrer">https://doi.org/10.1186/S12889-024-20606-6 <svg class="chev"><use href="#i-chev"/></svg></a>
+            </div>
           </li>
 
-          <li>
-            Saha, A., <strong>Mandal, B.</strong>, Muhammad, T., &amp; Ali, W. (2024).
-            <em>Decomposing the rural–urban differences in depression among multimorbid older patients in India: evidence from a cross-sectional study.</em>
-            BMC Psychiatry, 24(1), 1–18.
-            <a href="https://doi.org/10.1186/S12888-023-05480-7"
-               target="_blank" rel="noopener noreferrer">
-              https://doi.org/10.1186/S12888-023-05480-7
-            </a>
+          <li class="pub">
+            <span class="pub-no">08</span>
+            <div>
+              <p class="pub-meta">BMC Psychiatry · 2024</p>
+              <h3 class="pub-title"><a href="https://doi.org/10.1186/S12888-023-05480-7" target="_blank" rel="noopener noreferrer">Decomposing the rural–urban differences in depression among multimorbid older patients in India: evidence from a cross-sectional study.</a></h3>
+              <p class="pub-cite">Saha, A., <strong>Mandal, B.</strong>, Muhammad, T., &amp; Ali, W. (2024). BMC Psychiatry, 24(1), 1–18.</p>
+              <a class="more" href="https://doi.org/10.1186/S12888-023-05480-7" target="_blank" rel="noopener noreferrer">https://doi.org/10.1186/S12888-023-05480-7 <svg class="chev"><use href="#i-chev"/></svg></a>
+            </div>
           </li>
 
-          <li>
-            Saha, A., Muhammad, T., <strong>Mandal, B.</strong>, Adhikary, M., &amp; Barman, P. (2023).
-            <em>Socio-demographic and behavioral correlates of excess weight and its health consequences among older adults in India: Evidence from a cross-sectional study, 2017–18.</em>
-            PLOS ONE, 18(10), e0291920.
-            <a href="https://doi.org/10.1371/JOURNAL.PONE.0291920"
-               target="_blank" rel="noopener noreferrer">
-              https://doi.org/10.1371/JOURNAL.PONE.0291920
-            </a>
+          <li class="pub">
+            <span class="pub-no">09</span>
+            <div>
+              <p class="pub-meta">PLOS ONE · 2023</p>
+              <h3 class="pub-title"><a href="https://doi.org/10.1371/JOURNAL.PONE.0291920" target="_blank" rel="noopener noreferrer">Socio-demographic and behavioral correlates of excess weight and its health consequences among older adults in India: Evidence from a cross-sectional study, 2017–18.</a></h3>
+              <p class="pub-cite">Saha, A., Muhammad, T., <strong>Mandal, B.</strong>, Adhikary, M., &amp; Barman, P. (2023). PLOS ONE, 18(10), e0291920.</p>
+              <a class="more" href="https://doi.org/10.1371/JOURNAL.PONE.0291920" target="_blank" rel="noopener noreferrer">https://doi.org/10.1371/JOURNAL.PONE.0291920 <svg class="chev"><use href="#i-chev"/></svg></a>
+            </div>
           </li>
 
-          <li>
-            Saha, A., Muhammad, T., <strong>Mandal, B.</strong>, Govil, D., &amp; Ali, W. (2024).
-            <em>Moderating role of functional/ mobility limitations in the association between sleep problems and hypertension among middle-aged and older adults in India.</em>
-            Preventive Medicine Reports, 38, 102589.
-            <a href="https://doi.org/10.1016/J.PMEDR.2024.102589"
-               target="_blank" rel="noopener noreferrer">
-              https://doi.org/10.1016/J.PMEDR.2024.102589
-            </a>
+          <li class="pub">
+            <span class="pub-no">10</span>
+            <div>
+              <p class="pub-meta">Preventive Medicine Reports · 2024</p>
+              <h3 class="pub-title"><a href="https://doi.org/10.1016/J.PMEDR.2024.102589" target="_blank" rel="noopener noreferrer">Moderating role of functional/ mobility limitations in the association between sleep problems and hypertension among middle-aged and older adults in India.</a></h3>
+              <p class="pub-cite">Saha, A., Muhammad, T., <strong>Mandal, B.</strong>, Govil, D., &amp; Ali, W. (2024). Preventive Medicine Reports, 38, 102589.</p>
+              <a class="more" href="https://doi.org/10.1016/J.PMEDR.2024.102589" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/J.PMEDR.2024.102589 <svg class="chev"><use href="#i-chev"/></svg></a>
+            </div>
           </li>
 
-          <li>
-            Saha, A., Rahaman, M., <strong>Mandal, B.</strong>, Biswas, S., &amp; Govil, D. (2022).
-            <em>Rural urban differences in self-rated health among older adults: examining the role of marital status and living arrangements.</em>
-            BMC Public Health, 22(1), 1–16.
-            <a href="https://doi.org/10.1186/s12889-022-14569-9"
-               target="_blank" rel="noopener noreferrer">
-              https://doi.org/10.1186/s12889-022-14569-9
-            </a>
+          <li class="pub">
+            <span class="pub-no">11</span>
+            <div>
+              <p class="pub-meta">BMC Public Health · 2022</p>
+              <h3 class="pub-title"><a href="https://doi.org/10.1186/s12889-022-14569-9" target="_blank" rel="noopener noreferrer">Rural urban differences in self-rated health among older adults: examining the role of marital status and living arrangements.</a></h3>
+              <p class="pub-cite">Saha, A., Rahaman, M., <strong>Mandal, B.</strong>, Biswas, S., &amp; Govil, D. (2022). BMC Public Health, 22(1), 1–16.</p>
+              <a class="more" href="https://doi.org/10.1186/s12889-022-14569-9" target="_blank" rel="noopener noreferrer">https://doi.org/10.1186/s12889-022-14569-9 <svg class="chev"><use href="#i-chev"/></svg></a>
+            </div>
           </li>
         </ol>
-      </section>
+      </div>
+    </section>
 
-      <!-- CV -->
-      <section id="cv" class="section section-alt">
-        <h2>CV</h2>
-        <p>You can download my full curriculum vitae here:</p>
-        <p>
-          <a class="btn primary"
-             href="CV_Bittu_Mandal.pdf"
-             target="_blank"
-             rel="noopener noreferrer">
-            Download CV (PDF)
-          </a>
-        </p>
-      </section>
+    <!-- ===== CV ===== -->
+    <section id="cv" class="band band--stone">
+      <div class="container cv-row">
+        <div class="stack">
+          <span class="eyebrow">CV</span>
+          <div class="headbox">
+            <h2>Curriculum vitae</h2>
+          </div>
+          <p>You can download my full curriculum vitae here:</p>
+        </div>
+        <a class="button" href="CV_Bittu_Mandal.pdf" target="_blank" rel="noopener noreferrer">Download CV (PDF) <svg class="chev"><use href="#i-chev"/></svg></a>
+      </div>
+    </section>
 
-      <!-- CONTACT -->
-      <section id="contact" class="section">
-        <h2>Contact</h2>
+    <!-- ===== CONTACT + FOOTER ===== -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="stack" style="max-width:720px">
+          <span class="eyebrow">Contact</span>
+          <div class="headbox">
+            <h2>Get in touch</h2>
+          </div>
+        </div>
 
-        <p><strong>Name:</strong> Dr. Bittu Mandal</p>
-        <p><strong>Affiliation:</strong> National Centre for Good Governance (NCGG), Government of India</p>
-        <p><strong>Location:</strong> New Delhi, India</p>
-        <p>
-          <strong>Email:</strong>
-          <a href="mailto:mbittu545@gmail.com">mbittu545@gmail.com</a>
-        </p>
+        <div class="contact-grid">
+          <div>
+            <h3>Details</h3>
+            <dl class="details">
+              <div><dt>Name</dt><dd>Dr. Bittu Mandal</dd></div>
+              <div><dt>Affiliation</dt><dd>National Centre for Good Governance (NCGG), Government of India</dd></div>
+              <div><dt>Location</dt><dd>New Delhi, India</dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:mbittu545@gmail.com">mbittu545@gmail.com</a></dd></div>
+            </dl>
+          </div>
 
-        <h3>Elsewhere</h3>
-        <ul class="social-list">
-          <li>
-            <a href="https://www.linkedin.com/in/iambittumandal/"
-               target="_blank" rel="noopener noreferrer">
-               LinkedIn
-            </a>
-          </li>
-          <li>
-            <a href="https://scholar.google.co.in/citations?user=TPqUQ58AAAAJ&hl=ja"
-               target="_blank" rel="noopener noreferrer">
-               Google Scholar
-            </a>
-          </li>
-          <li>
-            <a href="https://orcid.org/0000-0002-8764-4946"
-               target="_blank" rel="noopener noreferrer">
-               ORCID
-            </a>
-          </li>
-          <li>
-            <a href="https://www.researchgate.net/profile/Bittu-Mandal-3"
-               target="_blank" rel="noopener noreferrer">
-               ResearchGate
-            </a>
-          </li>
-          <li>
-            <a href="https://x.com/imbittumandal"
-               target="_blank" rel="noopener noreferrer">
-               X (Twitter)
-            </a>
-          </li>
-          <li>
-            <a href="https://bittu-mandal.github.io/"
-               target="_blank" rel="noopener noreferrer">
-              GitHub
-            </a>
-          </li>
-        </ul>
-      </section>
+          <div>
+            <h3>Elsewhere</h3>
+            <ul class="links">
+              <li><a href="https://www.linkedin.com/in/iambittumandal/" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="ext"><use href="#i-ext"/></svg></a></li>
+              <li><a href="https://scholar.google.co.in/citations?user=TPqUQ58AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <svg class="ext"><use href="#i-ext"/></svg></a></li>
+              <li><a href="https://orcid.org/0000-0002-8764-4946" target="_blank" rel="noopener noreferrer">ORCID <svg class="ext"><use href="#i-ext"/></svg></a></li>
+              <li><a href="https://www.researchgate.net/profile/Bittu-Mandal-3" target="_blank" rel="noopener noreferrer">ResearchGate <svg class="ext"><use href="#i-ext"/></svg></a></li>
+              <li><a href="https://x.com/imbittumandal" target="_blank" rel="noopener noreferrer">X (Twitter) <svg class="ext"><use href="#i-ext"/></svg></a></li>
+              <li><a href="https://github.com/bittu-mandal" target="_blank" rel="noopener noreferrer">GitHub <svg class="ext"><use href="#i-ext"/></svg></a></li>
+            </ul>
+          </div>
 
-      <footer class="site-footer">
-        <p>&copy; <span id="year"></span> Bittu Mandal</p>
-        <a href="#about" class="back-to-top">↑ Back to top</a>
-      </footer>
+          <div>
+            <h3>On this page</h3>
+            <ul class="links">
+              <li><a href="#about">About</a></li>
+              <li><a href="#research">Research</a></li>
+              <li><a href="#publications">Publications</a></li>
+              <li><a href="#cv">CV</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+        </div>
 
-    </main>
-  </div>
+        <footer class="footer-bar">
+          <div class="footer-brand">
+            <a class="badge badge--small" href="#top" aria-label="Back to top">BM</a>
+            <span>&copy; <span id="year"></span> Bittu Mandal</span>
+          </div>
+          <a href="#top">↑ Back to top</a>
+        </footer>
+      </div>
+    </section>
+  </main>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    (function () {
+      var btn = document.querySelector('.menu-button');
+      var menu = document.getElementById('menu');
+      var closeBtn = menu.querySelector('.menu-close');
+
+      function open() {
+        menu.classList.add('is-open');
+        document.body.classList.add('menu-open');
+        btn.setAttribute('aria-expanded', 'true');
+        btn.hidden = true;
+        closeBtn.focus();
+      }
+      function close(restoreFocus) {
+        menu.classList.remove('is-open');
+        document.body.classList.remove('menu-open');
+        btn.setAttribute('aria-expanded', 'false');
+        btn.hidden = false;
+        if (restoreFocus) btn.focus();
+      }
+
+      btn.addEventListener('click', open);
+      menu.querySelectorAll('[data-close]').forEach(function (el) {
+        el.addEventListener('click', function () { close(el === closeBtn); });
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && menu.classList.contains('is-open')) close(true);
+      });
+    })();
   </script>
 </body>
 </html>
