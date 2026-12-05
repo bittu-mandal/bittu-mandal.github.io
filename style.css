@@ -590,62 +590,7 @@ a.pub-note:hover { background: var(--bronze); color: var(--white); }
 }
 .pass-stub .button { white-space: nowrap; font-size: var(--small); padding-left: 14px; padding-right: 14px; }
 
-/* ---------- book chapters: illustrated 3D book ---------- */
-.chapter {
-  margin-top: 56px; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
-  border: var(--stroke) solid var(--bronze); background: var(--white);
-}
-.chapter-art {
-  position: relative; display: flex; align-items: center; justify-content: center;
-  padding: 56px 32px 64px; border-right: var(--stroke) solid var(--bronze);
-  background-color: var(--stone);
-  background-image: radial-gradient(rgba(158, 101, 68, .22) 1px, transparent 1.2px);
-  background-size: 16px 16px; perspective: 1100px; overflow: hidden;
-}
-.book {
-  --t: 26px; position: relative; z-index: 1; width: 196px; height: 290px;
-  transform-style: preserve-3d; transform: rotateY(28deg) rotateX(2deg);
-  transition: transform .7s cubic-bezier(.2, .7, .2, 1);
-}
-.chapter:hover .book { transform: rotateY(12deg) rotateX(2deg) translateY(-6px); }
-.book-front {
-  position: absolute; inset: 0; transform: translateZ(calc(var(--t) / 2));
-  display: flex; flex-direction: column; padding: 22px 18px 18px;
-  background: linear-gradient(160deg, var(--bronze-light), var(--bronze) 45%, var(--bronze-dark));
-  color: var(--white); box-shadow: inset 6px 0 10px -6px rgba(0, 0, 0, .35), 26px 30px 44px -20px rgba(60, 35, 20, .5);
-}
-.book-front::before { content: ""; position: absolute; inset: 8px; border: var(--stroke) solid rgba(255, 255, 255, .35); pointer-events: none; }
-.book-series, .book-title { padding-right: 26px; }
-.book-series { font: 400 .625rem/1 var(--font-mono); letter-spacing: .18em; text-transform: uppercase; opacity: .85; }
-.book-title { margin-top: 14px; font-size: 1.1875rem; font-weight: 300; line-height: 1.18; }
-.book-sub { margin-top: 8px; font-size: .75rem; line-height: 1.35; opacity: .85; }
-.book-motif { flex-shrink: 0; margin-top: auto; width: 100%; height: auto; color: rgba(255, 255, 255, .8); }
-.book-eds { margin-top: 10px; font-size: .625rem; line-height: 1.4; letter-spacing: .06em; text-transform: uppercase; opacity: .85; }
-.book-ribbon {
-  position: absolute; top: -10px; right: 20px; padding: 16px 7px 12px; background: var(--white); color: var(--bronze);
-  font: 600 .625rem/1 var(--font-mono); letter-spacing: .06em; writing-mode: vertical-rl;
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 88%, 0 100%); box-shadow: 0 2px 4px rgba(0, 0, 0, .2);
-}
-.book-spine {
-  position: absolute; top: 0; left: calc(var(--t) / -2); width: var(--t); height: 100%;
-  transform: rotateY(-90deg); background: var(--bronze-dark); color: rgba(255, 255, 255, .85);
-  display: flex; align-items: center; justify-content: center; overflow: hidden;
-}
-.book-spine span { writing-mode: vertical-rl; transform: rotate(180deg); font-size: .5625rem; letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; }
-
-.chapter-body { padding: 40px 44px 44px; }
-.chapter-body .pub-meta { margin-bottom: 14px; }
-.chapter-title { margin: 16px 0 14px; font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 300; line-height: 1.22; }
-.chapter-title a { text-decoration: none; }
-.chapter-title a:hover { color: var(--bronze); }
-.chapter-body .pub-cite em { font-style: italic; }
-.chapter-lede { margin-top: 16px; font-size: 1.0625rem; line-height: 1.6; color: var(--ink-3); }
-.chips { list-style: none; margin: 20px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.chips li {
-  padding: 5px 12px; border: var(--stroke) solid var(--rule); background: var(--stone-light);
-  font: 400 var(--tiny)/1.4 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3);
-}
-.chapter-body .button-row { margin-top: 28px; }
+.pub-cite em { font-style: italic; }
 
 /* ---------- responsive (v3) ---------- */
 @media (max-width: 991px) {
@@ -657,8 +602,6 @@ a.pub-note:hover { background: var(--bronze); color: var(--white); }
   .pass { grid-template-columns: minmax(0, 1fr) minmax(0, 15rem); }
   .pass-art { grid-column: 1 / -1; border-right: 0; border-bottom: var(--stroke) solid var(--bronze); padding: 20px 24% 0; }
   .pass-stub::before { top: -13px; }
-  .chapter { grid-template-columns: 1fr; }
-  .chapter-art { border-right: 0; border-bottom: var(--stroke) solid var(--bronze); padding: 48px 24px 60px; }
 }
 @media (max-width: 767px) {
   .focus { grid-template-columns: 1fr; margin-top: 40px; gap: 20px; }
@@ -677,11 +620,4 @@ a.pub-note:hover { background: var(--bronze); color: var(--white); }
   .pass-admit { margin: 0; }
   .pass-stub .button { width: 100%; justify-content: center; }
   .media-all { text-align: left; }
-  .chapter-art { padding: 40px 20px 52px; }
-  .book { width: 180px; height: 282px; --t: 22px; }
-  .book-front { padding: 20px 16px 16px; }
-  .book-title { font-size: 1.0625rem; margin-top: 12px; }
-  .book-sub { font-size: .6875rem; }
-  .book-eds { font-size: .5625rem; letter-spacing: .03em; }
-  .chapter-body { padding: 26px 20px 30px; }
 }
