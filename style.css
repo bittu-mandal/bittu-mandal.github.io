@@ -539,28 +539,56 @@ a.pub-note:hover { background: var(--bronze); color: var(--white); }
 
 .media-all { margin-top: 20px; text-align: right; }
 
-/* ---------- talks ---------- */
-.talk { margin-top: 56px; border: var(--stroke) solid var(--bronze); }
-.talk-media { display: block; border-bottom: var(--stroke) solid var(--bronze); overflow: hidden; background: var(--stone-light); }
-.talk-media img { width: 100%; aspect-ratio: 1254 / 330; object-fit: cover; object-position: top center; transition: transform .6s ease; }
-.talk-media:hover img { transform: scale(1.02); }
-.talk-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); }
-.talk-date {
-  padding: 36px 32px; border-right: var(--stroke) solid var(--rule); background: var(--stone);
-  display: flex; flex-direction: column; gap: 6px;
+/* ---------- talks: illustrated speaker pass ---------- */
+.pass {
+  position: relative; margin-top: 56px; display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 5fr) minmax(0, 2.4fr);
+  border: var(--stroke) solid var(--bronze); background: var(--white);
+  transition: transform .35s ease, box-shadow .35s ease;
 }
-.talk-date .d { font: 300 3rem/1 var(--font-mono); color: var(--bronze); letter-spacing: -.02em; }
-.talk-date .m { font-size: var(--small); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
-.talk-date .loc { margin-top: 14px; font-size: .9375rem; color: var(--ink-3); }
-.talk-body { padding: 36px 40px 40px; }
+.pass:hover { transform: translateY(-4px); box-shadow: 0 18px 40px -24px rgba(127, 79, 51, .45); }
+.pass-art {
+  color: var(--bronze); padding: 28px 28px 0; border-right: var(--stroke) solid var(--bronze);
+  background-color: var(--stone);
+  background-image: radial-gradient(rgba(158, 101, 68, .22) 1px, transparent 1.2px);
+  background-size: 16px 16px; display: flex; align-items: flex-end; overflow: hidden;
+}
+.pass-art svg { display: block; width: 100%; height: auto; }
+.pass-label { font: 600 10px/1 var(--font-mono); letter-spacing: .2em; fill: var(--bronze); }
+.pass-route { animation: pass-route 1.6s linear infinite; }
+@keyframes pass-route { to { stroke-dashoffset: -20; } }
+.pass-pin { transform-box: fill-box; transform-origin: 50% 100%; animation: pass-pin 2.4s ease-in-out infinite; }
+@keyframes pass-pin { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+
+.pass-main { padding: 40px 40px 36px; display: flex; flex-direction: column; justify-content: center; }
 .talk-role {
-  display: inline-block; padding: 5px 12px; background: var(--bronze); color: var(--white);
+  align-self: flex-start; display: inline-block; padding: 5px 12px; background: var(--bronze); color: var(--white);
   font-size: var(--tiny); font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
 }
-.talk-body h3 { margin: 16px 0 12px; font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 300; line-height: 1.25; }
-.talk-org { font-size: 1rem; color: var(--bronze); margin-bottom: 14px; }
-.talk-body p:not(.talk-org) { font-size: 1.0625rem; line-height: 1.6; color: var(--ink-3); }
-.talk-body .button { margin-top: 24px; }
+.pass-main h3 { margin: 18px 0 26px; font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 300; line-height: 1.22; }
+.pass-fields { margin: 0; display: grid; gap: 0; border-top: var(--stroke) solid var(--rule); }
+.pass-fields div { display: grid; grid-template-columns: 84px 1fr; gap: 12px; padding: 11px 0; border-bottom: var(--stroke) solid var(--rule); }
+.pass-fields dt { font: 400 var(--tiny)/1.6 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-4); }
+.pass-fields dd { margin: 0; font-size: 1.0625rem; color: var(--ink-2); }
+
+.pass-stub {
+  position: relative; padding: 36px 24px; background: var(--tint);
+  border-left: 2px dashed var(--bronze);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 4px;
+}
+.pass-stub::before, .pass-stub::after {
+  content: ""; position: absolute; left: -13px; width: 24px; height: 24px; border-radius: 50%;
+  background: var(--white); border: var(--stroke) solid var(--bronze);
+}
+.pass-stub::before { top: -13px; clip-path: inset(50% 0 0 0); }
+.pass-stub::after { bottom: -13px; clip-path: inset(0 0 50% 0); }
+.pass-day { font: 300 clamp(2.5rem, 4vw, 3.25rem)/1 var(--font-mono); color: var(--bronze); letter-spacing: -.03em; }
+.pass-month { font-size: var(--small); font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); }
+.pass-admit {
+  margin: 18px 0 22px; padding: 6px 14px; border: var(--stroke) solid var(--bronze); color: var(--bronze);
+  font: 400 var(--tiny)/1 var(--font-mono); letter-spacing: .3em; text-transform: uppercase;
+}
+.pass-stub .button { white-space: nowrap; font-size: var(--small); padding-left: 14px; padding-right: 14px; }
 
 /* ---------- responsive (v3) ---------- */
 @media (max-width: 991px) {
@@ -569,6 +597,9 @@ a.pub-note:hover { background: var(--bronze); color: var(--white); }
   .slide-media img { max-height: 320px; }
   .slide-body { padding: 28px 28px 32px; }
   .slide-body .button { margin-top: 8px; }
+  .pass { grid-template-columns: minmax(0, 1fr) minmax(0, 15rem); }
+  .pass-art { grid-column: 1 / -1; border-right: 0; border-bottom: var(--stroke) solid var(--bronze); padding: 20px 24% 0; }
+  .pass-stub::before { top: -13px; }
 }
 @media (max-width: 767px) {
   .focus { grid-template-columns: 1fr; margin-top: 40px; gap: 20px; }
@@ -577,10 +608,14 @@ a.pub-note:hover { background: var(--bronze); color: var(--white); }
   .media-head { align-items: flex-start; }
   .slide-media { padding: 16px; }
   .slide-body { padding: 22px 20px 26px; }
-  .talk-grid { grid-template-columns: 1fr; }
-  .talk-date { border-right: 0; border-bottom: var(--stroke) solid var(--rule); padding: 22px 20px; flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
-  .talk-date .d { font-size: 2.25rem; }
-  .talk-date .loc { margin-top: 0; width: 100%; }
-  .talk-body { padding: 24px 20px 28px; }
+  .pass { grid-template-columns: 1fr; }
+  .pass-main { padding: 26px 20px 28px; }
+  .pass-fields div { grid-template-columns: 70px 1fr; }
+  .pass-stub { border-left: 0; border-top: 2px dashed var(--bronze); flex-direction: row; flex-wrap: wrap; gap: 8px 14px; padding: 24px 20px; }
+  .pass-stub::before, .pass-stub::after { top: -13px; bottom: auto; clip-path: inset(0 0 0 50%); }
+  .pass-stub::before { left: -13px; }
+  .pass-stub::after { left: auto; right: -13px; clip-path: inset(0 50% 0 0); }
+  .pass-admit { margin: 0; }
+  .pass-stub .button { width: 100%; justify-content: center; }
   .media-all { text-align: left; }
 }
