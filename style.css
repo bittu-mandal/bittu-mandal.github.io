@@ -289,6 +289,11 @@ ul, ol { padding: 0; list-style: none; }
 /* ---------- about ---------- */
 .about-body p { font-size: var(--lead); line-height: 1.6; color: var(--ink-2); }
 .about-body p + p { margin-top: 20px; }
+.about-intro { grid-column: 1 / -1; }
+.about-intro .eyebrow { padding: 11px 20px 10px; font-size: 1rem; letter-spacing: .08em; }
+.about-intro .headbox { padding: 18px 24px 24px; }
+.about-intro .headbox h2 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.06; letter-spacing: -.015em; text-wrap: balance; }
+.about-grid .about-body { grid-column: 2; }
 .about-body .aside {
   margin-top: 36px; padding-left: 20px;
   border-left: 2px solid var(--bronze);
@@ -594,6 +599,7 @@ a.pub-note:hover { background: var(--bronze); color: var(--white); }
 
 /* ---------- responsive (v3) ---------- */
 @media (max-width: 991px) {
+  .about-grid .about-body { grid-column: 1 / -1; }
   .slide { grid-template-columns: 1fr; min-height: 0; }
   .slide-media { border-right: 0; border-bottom: var(--stroke) solid var(--rule); padding: 24px; }
   .slide-media img { max-height: 320px; }
